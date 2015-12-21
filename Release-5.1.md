@@ -8,3 +8,5 @@ The WPF Designer was split out past SharpDevelop 5.1 RC. Changes since then:
 * In-place edit of formatted text
 * XAML 2009 support
 * Thumbnail view fixes
+* Missing Editors for TimeSpan, Color and FormatedText, they will be included in the next release again!
+* Remove Dependency to Extended Wpf Toolkit
