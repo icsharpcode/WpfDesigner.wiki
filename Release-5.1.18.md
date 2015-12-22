@@ -1,4 +1,4 @@
-# Version 5.1
+# Version 5.1 - 12/22/2015
 
 The WPF Designer was split out past SharpDevelop 5.1 RC. Changes since then:
 
